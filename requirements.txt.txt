@@ -1,3 +1,5 @@
 mcp>=1.9
 pyytlounge>=2.1
 httpx
+uvicorn
+aiohttp
